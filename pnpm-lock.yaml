@@ -27,7 +27,7 @@ importers:
         specifier: 25.9.12
         version: 25.9.12
       '@types/react':
-        specifier: ^19.3.2
+        specifier: ^19.3.3
         version: 19.3.3
       '@types/react-dom':
         specifier: ^19.3.0
@@ -604,7 +604,7 @@ packages:
     resolution: {integrity: sha512-1Duyg48TdJNdyhEB8Xn1L36bT9Pv6GUtlKjHxOys8xkaF/rQq3XJE+bAurSK/AgIz5mGFsb77cn9Pb20+WCScw==}
 
   '@piro0919/eslint-config@https://codeload.github.com/piro0919/eslint-config/tar.gz/d2927b7c3cd5a7a1eaa23dd5611ef7e1fe0a7be4':
-    resolution: {gitHosted: true, tarball: https://codeload.github.com/piro0919/eslint-config/tar.gz/d2927b7c3cd5a7a1eaa23dd5611ef7e1fe0a7be4}
+    resolution: {gitHosted: true, integrity: sha512-TgB6I0MWj6pjyKWEMupks28j3dg6bsaMY03da/hUClPJQeitoUIC1IbPsNh6dwQNA2/vmKFuB3GJddMFRNn/ew==, tarball: https://codeload.github.com/piro0919/eslint-config/tar.gz/d2927b7c3cd5a7a1eaa23dd5611ef7e1fe0a7be4}
     version: 1.1.0
     peerDependencies:
       eslint: ^9.0.0 || ^10.0.0
