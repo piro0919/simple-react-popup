@@ -54,7 +54,7 @@ importers:
         specifier: ^25.0.1
         version: 25.0.1
       lefthook:
-        specifier: ^2.2.3
+        specifier: ^2.2.4
         version: 2.2.4
       next:
         specifier: ^16.4.6
@@ -588,7 +588,7 @@ packages:
     resolution: {integrity: sha512-gw4k9syEmnckbOgw2A2FU1TBDdX9hfwV9jEn/uio65pguPzwWiXQS3OIJDMEhv9m06tj9XiEe6RoD0YA+LgreA==}
 
   '@piro0919/eslint-config@https://codeload.github.com/piro0919/eslint-config/tar.gz/d2927b7c3cd5a7a1eaa23dd5611ef7e1fe0a7be4':
-    resolution: {gitHosted: true, integrity: sha512-TgB6I0MWj6pjyKWEMupks28j3dg6bsaMY03da/hUClPJQeitoUIC1IbPsNh6dwQNA2/vmKFuB3GJddMFRNn/ew==, tarball: https://codeload.github.com/piro0919/eslint-config/tar.gz/d2927b7c3cd5a7a1eaa23dd5611ef7e1fe0a7be4}
+    resolution: {gitHosted: true, tarball: https://codeload.github.com/piro0919/eslint-config/tar.gz/d2927b7c3cd5a7a1eaa23dd5611ef7e1fe0a7be4}
     version: 1.1.0
     peerDependencies:
       eslint: ^9.0.0 || ^10.0.0
